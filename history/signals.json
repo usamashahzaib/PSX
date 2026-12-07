@@ -107705,5 +107705,905 @@
         "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 317.84,
+    "rsi": 48.26,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 153.05,
+    "rsi": 23.77,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 163.58,
+    "rsi": 20.58,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 815.32,
+    "rsi": 39.8,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Volume spike; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 113.54,
+    "rsi": 30.96,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 404.65,
+    "rsi": 20.07,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 229.05,
+    "rsi": 38.86,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Volume spike; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 224.89,
+    "rsi": 38.24,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 235.52,
+    "rsi": 22.04,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 84.0,
+    "rsi": 48.39,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 66.7,
+    "rsi": 40.05,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 102.0,
+    "rsi": 52.67,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 118.96,
+    "rsi": 32.59,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 164.35,
+    "rsi": 30.33,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 368.62,
+    "rsi": 21.17,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.32,
+    "rsi": 50.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 105.46,
+    "rsi": 58.05,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 332.8,
+    "rsi": 45.68,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 145.59,
+    "rsi": 32.79,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 69.07,
+    "rsi": 39.44,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 463.19,
+    "rsi": 24.29,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.6,
+    "rsi": 60.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 66.0,
+    "rsi": 12.4,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.94,
+    "rsi": 52.28,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-08T04:58:10.556585+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.19,
+      "headlines": [
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma",
+        "The Reko Diq Attack A Blow to Pakistan\u2019s Security, Economy, and Investment Hopes - The Times of Israel",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Why the World Keeps Lending to Pakistan - orfonline.org",
+        "Chinese Submarines for Pakistan, US Patrol Aircraft for India: US-China Rivalry Spreads to the Indian Ocean - Economy.ac"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
