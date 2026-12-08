@@ -108605,5 +108605,805 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 319.18,
+    "rsi": 54.79,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 156.38,
+    "rsi": 27.22,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 167.07,
+    "rsi": 25.17,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 856.08,
+    "rsi": 46.04,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 113.58,
+    "rsi": 33.14,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 407.01,
+    "rsi": 18.21,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 232.83,
+    "rsi": 42.19,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 226.81,
+    "rsi": 34.57,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 242.82,
+    "rsi": 23.28,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 84.51,
+    "rsi": 49.56,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 68.24,
+    "rsi": 51.92,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 103.95,
+    "rsi": 58.68,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 117.79,
+    "rsi": 27.72,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 168.12,
+    "rsi": 37.58,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 371.22,
+    "rsi": 21.03,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.67,
+    "rsi": 61.58,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 105.4,
+    "rsi": 60.32,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 329.84,
+    "rsi": 42.76,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 148.2,
+    "rsi": 41.69,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 68.87,
+    "rsi": 36.2,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 479.73,
+    "rsi": 30.07,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.79,
+    "rsi": 67.43,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 67.27,
+    "rsi": 13.03,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.77,
+    "rsi": 52.79,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-09T03:01:14.985528+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.222,
+      "headlines": [
+        "Can Pakistan and Russia Turn Political Goodwill Into an Economic Partnership? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Apple Pay arrives in Pakistan: Everything you need to know - Gulf News",
+        "Apple Pay launches in Pakistan as country moves towards cashless economy - Dawn",
+        "Pakistan Economy - Monetary Policy Survey; Majority Expects No Change; We Also Expect No Change - Smartkarma"
+      ],
+      "reasons": []
+    }
   }
 ]
