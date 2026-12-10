@@ -109405,5 +109405,905 @@
       ],
       "reasons": []
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 320.03,
+    "rsi": 43.94,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 162.85,
+    "rsi": 38.23,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 175.26,
+    "rsi": 33.48,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 866.88,
+    "rsi": 55.51,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 116.08,
+    "rsi": 37.44,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 412.22,
+    "rsi": 16.27,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 231.78,
+    "rsi": 35.17,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 231.38,
+    "rsi": 34.46,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 244.03,
+    "rsi": 20.66,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 82.83,
+    "rsi": 40.84,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 67.95,
+    "rsi": 45.74,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 102.0,
+    "rsi": 52.58,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 117.97,
+    "rsi": 32.39,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 165.17,
+    "rsi": 35.67,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 378.64,
+    "rsi": 22.1,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.61,
+    "rsi": 56.4,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 104.65,
+    "rsi": 30.5,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 331.15,
+    "rsi": 33.07,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; MACD bullish crossover; Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 148.5,
+    "rsi": 46.09,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 68.26,
+    "rsi": 21.83,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 503.71,
+    "rsi": 40.52,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.67,
+    "rsi": 49.77,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 68.48,
+    "rsi": 16.97,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.15,
+    "rsi": 47.72,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": false
+    },
+    "reason": "KSE trend not bearish",
+    "time": "2026-12-10T06:02:18.623100+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.169,
+      "headlines": [
+        "Pakistan central bank holds key rate at 10.5%, defying expectations - Reuters",
+        "SBP keeps interest rate unchanged at 11.5pc - Dawn",
+        "Pakistan raises key interest rate to 12% amid high energy costs - TRT World",
+        "Renewed US-Iran conflict dampens hopes of Pakistan interest rate cut \u2014 survey - Arab News PK",
+        "Is SBP hiding its exchange rate assumptions? - The Express Tribune",
+        "Pakistan central bank seen holding rates steady as the oil rally clouds inflation outlook - Reuters",
+        "SBP likely to raise policy rate to 12%: Bloomberg - Mettis Global",
+        "Central bank raises policy rate by 50 basis points to 12pc - Dawn"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
