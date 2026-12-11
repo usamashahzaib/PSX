@@ -110305,5 +110305,855 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 320.03,
+    "rsi": 43.94,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 162.85,
+    "rsi": 38.23,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 175.26,
+    "rsi": 33.48,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 866.88,
+    "rsi": 55.51,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 116.08,
+    "rsi": 37.44,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 412.22,
+    "rsi": 16.27,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 231.78,
+    "rsi": 35.17,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 231.38,
+    "rsi": 34.46,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 244.03,
+    "rsi": 20.66,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 82.83,
+    "rsi": 40.84,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 67.95,
+    "rsi": 45.74,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 102.0,
+    "rsi": 52.58,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 117.97,
+    "rsi": 32.39,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 165.17,
+    "rsi": 35.67,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 378.64,
+    "rsi": 22.1,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.61,
+    "rsi": 56.4,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 104.65,
+    "rsi": 30.5,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 331.15,
+    "rsi": 33.07,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; MACD bullish crossover; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 148.5,
+    "rsi": 46.09,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 68.26,
+    "rsi": 21.83,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 503.71,
+    "rsi": 40.52,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.67,
+    "rsi": 49.77,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 68.48,
+    "rsi": 16.97,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.15,
+    "rsi": 47.72,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-11T08:44:26.378731+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.167,
+      "headlines": [
+        "Why Pakistan is battling a wheat crisis despite being a major producer - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Pakistan\u2019s G20 Exclusion: The Limits of Strategic Relevance - orfonline.org",
+        "Why Pakistan\u2019s Balochistan Strategy Needs a Reset - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Apple Pay launches in Pakistan, expanding digital payment options - Anadolu Ajans\u0131",
+        "Pakistan walks a tightrope in Yemen conflict - East Asia Forum",
+        "Deadly Attack Threatens Pakistan\u2019s Critical Minerals Ambitions - Bloomberg.com",
+        "Islamabad urges sustained engagement to strengthen Pakistan-US economic partnership - Arab News PK"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
