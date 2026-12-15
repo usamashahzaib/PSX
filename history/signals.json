@@ -111155,5 +111155,905 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 309.12,
+    "rsi": 19.77,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 166.05,
+    "rsi": 41.54,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 186.21,
+    "rsi": 39.51,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 845.25,
+    "rsi": 39.21,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 117.88,
+    "rsi": 35.25,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 408.71,
+    "rsi": 8.31,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 237.92,
+    "rsi": 46.66,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 230.57,
+    "rsi": 31.81,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 249.43,
+    "rsi": 25.37,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 81.19,
+    "rsi": 42.14,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 66.73,
+    "rsi": 23.71,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 98.89,
+    "rsi": 47.27,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 120.66,
+    "rsi": 23.81,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 171.22,
+    "rsi": 41.46,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 375.0,
+    "rsi": 17.84,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.33,
+    "rsi": 53.49,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 103.98,
+    "rsi": 25.8,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 333.84,
+    "rsi": 34.65,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 155.82,
+    "rsi": 55.34,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 69.76,
+    "rsi": 24.34,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 541.27,
+    "rsi": 51.63,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.46,
+    "rsi": 33.86,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 73.06,
+    "rsi": 28.98,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.98,
+    "rsi": 56.64,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-15T12:52:56.798795+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.83,
+      "headlines": [
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Beyond IMF Approval: Can Pakistan Convert Economic Stability Into Sustainable Growth? - OpEd - Eurasia Review",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "IMF clears $1.2 billion for Pakistan - Reuters",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN",
+        "A separatist campaign of economic warfare threatens infrastructure and business confidence in Balochistan - ACLED",
+        "German Foreign Minister\u2019s Visit to Pakistan Discusses Iran, Ukraine, Critical Minerals - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
