@@ -112055,5 +112055,856 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 284.80999755859375,
+    "rsi": 6.52,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 205.30999755859375,
+    "rsi": 14.49,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 417.0199890136719,
+    "rsi": 31.24,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 352.9800109863281,
+    "rsi": 37.4,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 390.010009765625,
+    "rsi": 36.59,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 289.8299865722656,
+    "rsi": 0.39,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 286.1199951171875,
+    "rsi": 24.02,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 118.94999694824219,
+    "rsi": 71.12,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 219.5,
+    "rsi": 54.79,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 7.860000133514404,
+    "rsi": 19.05,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 189.4499969482422,
+    "rsi": 53.86,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 103.30999755859375,
+    "rsi": 38.65,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 292.9200134277344,
+    "rsi": 51.73,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 861.2000122070312,
+    "rsi": 15.57,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 11.4399995803833,
+    "rsi": 43.64,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 577.7100219726562,
+    "rsi": 57.89,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 15.039999961853027,
+    "rsi": 11.26,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 128.9199981689453,
+    "rsi": 28.31,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 31.969999313354492,
+    "rsi": 0.38,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 668.030029296875,
+    "rsi": 71.19,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 44.36000061035156,
+    "rsi": 53.26,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 86.01000213623047,
+    "rsi": 19.3,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 22.850000381469727,
+    "rsi": 41.74,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-16T09:50:21.616237+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.921,
+      "headlines": [
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "The Role of Digital Payments in Pakistan's Online Economy - Augusta Free Press",
+        "Microtel by Wyndham to Enter Pakistan with New Hotel in Multan - Hospitality Net",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg",
+        "Pakistan-Bangladesh trade deal poses fresh risks to India's farm exports - Business Standard",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "Fed cut supports EM flows / Fed cut EM flows \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a",
+        "PKR depreciation broadly negative / PKR \u06a9\u0645\u0632\u0648\u0631\u06cc \u0639\u0645\u0648\u0645\u06cc \u0645\u0646\u0641\u06cc",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
