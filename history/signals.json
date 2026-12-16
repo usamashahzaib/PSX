@@ -112906,5 +112906,855 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 311.08,
+    "rsi": 17.67,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 165.78,
+    "rsi": 37.17,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 193.32,
+    "rsi": 50.97,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 826.73,
+    "rsi": 30.25,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 124.18,
+    "rsi": 49.52,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 412.53,
+    "rsi": 14.12,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 234.58,
+    "rsi": 45.1,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 232.12,
+    "rsi": 31.69,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 260.11,
+    "rsi": 31.74,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 82.77,
+    "rsi": 48.36,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 65.58,
+    "rsi": 11.18,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 97.9,
+    "rsi": 26.52,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 122.99,
+    "rsi": 36.21,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 172.27,
+    "rsi": 43.85,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 409.61,
+    "rsi": 27.84,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.71,
+    "rsi": 64.09,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 104.04,
+    "rsi": 18.09,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 336.83,
+    "rsi": 40.45,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 149.78,
+    "rsi": 31.46,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 69.64,
+    "rsi": 20.44,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; MACD bullish crossover; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 559.58,
+    "rsi": 58.6,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.77,
+    "rsi": 31.71,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 72.53,
+    "rsi": 19.9,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 37.03,
+    "rsi": 58.03,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-17T01:00:04.824501+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.821,
+      "headlines": [
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "\u201cBlighted Harvest\u201d: Labor Rights Abuses in Pakistan\u2019s Agricultural Economy | HRW - Human Rights Watch",
+        "Why Pakistan Didn\u2019t Make It to the G20 Guest List - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures - Dawn",
+        "Omani-Pakistani Business Meetings Discuss Means of Enhancing Economic, Trade Relations - Fana News -",
+        "Pakistan Holds Interest Rate as Inflation Risks Persist - Bloomberg.com",
+        "Pakistan receives $1.2 billion from IMF as Middle East conflict clouds economic outlook - Arab News PK",
+        "Aga Khan University has economic impact of $1.7 billion in Pakistan - AKDN"
+      ],
+      "reasons": [
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish"
+      ]
+    }
   }
 ]
