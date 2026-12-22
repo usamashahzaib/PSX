@@ -116431,5 +116431,855 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 312.92,
+    "rsi": 28.73,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 161.88,
+    "rsi": 29.33,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 186.78,
+    "rsi": 54.58,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 823.54,
+    "rsi": 22.92,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 124.33,
+    "rsi": 38.15,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 418.95,
+    "rsi": 18.27,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 237.43,
+    "rsi": 29.9,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 237.14,
+    "rsi": 30.35,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 262.89,
+    "rsi": 30.05,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 82.26,
+    "rsi": 27.89,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 65.25,
+    "rsi": 30.67,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 95.5,
+    "rsi": 29.55,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 126.96,
+    "rsi": 34.43,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 170.15,
+    "rsi": 35.9,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 397.16,
+    "rsi": 4.85,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.11,
+    "rsi": 36.29,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 103.67,
+    "rsi": 23.33,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 325.88,
+    "rsi": 34.6,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 151.07,
+    "rsi": 32.79,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; MACD bullish crossover; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 67.72,
+    "rsi": 18.95,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 544.46,
+    "rsi": 54.31,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.42,
+    "rsi": 23.35,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 75.09,
+    "rsi": 22.11,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.21,
+    "rsi": 54.85,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-22T22:38:33.789791+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.062,
+      "headlines": [
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "Shehbaz Sharif Says India\u2019s Economy Got Ahead, \u2018No One\u2019s Fault\u2019 - ClashReport",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "'We just kept watching': Shehbaz Sharif admits Pakistan failed to keep pace with India - Firstpost",
+        "Shehbaz Sharif laments Indian economy grew rapidly while Pakistan 'just kept watching' - The Week",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "India's economy ahead, we just kept watching: Pakistan PM's rare praise for Delhi - India Today"
+      ],
+      "reasons": [
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
