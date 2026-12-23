@@ -117281,5 +117281,605 @@
         "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "reason": "Macro veto -0.48 / macro veto",
+    "time": "2026-12-23T22:29:41.897514+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": -0.48,
+      "headlines": [
+        "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV",
+        "'We were once ahead of India': Shehbaz Sharif's rare admission on Pakistan's economic slide, then a 'no o - The Times of India",
+        "Pakistan PM Shahbaz Sharif praises India's growth, says their economy moved far ahead while we kept watchi - The Economic Times",
+        "India's economy got ahead, we just kept watching: Pak PM | 'Today, two countries are not in competition' | Inshorts - Inshorts",
+        "Shehbaz Sharif admits Pakistan fell behind India economically, says \u2018we just kept watching\u2019 - The Economic Times",
+        "Is Pakistan Rethinking its Financial Dependence on China? - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "\u2018Where do you go?\u2019: Pakistan\u2019s farm workers hold economy up without rights - Al Jazeera",
+        "Pakistan Prime Minister Acknowledges India\u2019s Economic Growth Has Outpaced Pakistan - INDIA New England News"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
+      ]
+    }
   }
 ]
