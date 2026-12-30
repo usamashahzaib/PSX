@@ -120131,5 +120131,905 @@
         "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2"
       ]
     }
+  },
+  {
+    "symbol": "ENGRO",
+    "action": "HOLD",
+    "price": 316.09,
+    "rsi": 31.14,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "OGDC",
+    "action": "HOLD",
+    "price": 165.35,
+    "rsi": 72.3,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PPL",
+    "action": "HOLD",
+    "price": 188.18,
+    "rsi": 71.89,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "LUCK",
+    "action": "HOLD",
+    "price": 866.26,
+    "rsi": 49.73,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": true,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Volume spike; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HUBC",
+    "action": "HOLD",
+    "price": 123.48,
+    "rsi": 37.89,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PSO",
+    "action": "HOLD",
+    "price": 434.21,
+    "rsi": 46.14,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MCB",
+    "action": "HOLD",
+    "price": 237.82,
+    "rsi": 43.75,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UBL",
+    "action": "HOLD",
+    "price": 238.9,
+    "rsi": 53.48,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HBL",
+    "action": "HOLD",
+    "price": 273.25,
+    "rsi": 68.34,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SYS",
+    "action": "HOLD",
+    "price": 84.6,
+    "rsi": 42.52,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": true,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "MACD bullish crossover; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "EFERT",
+    "action": "HOLD",
+    "price": 67.98,
+    "rsi": 45.56,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "UNITY",
+    "action": "HOLD",
+    "price": 179.74,
+    "rsi": 90.0,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "TGL",
+    "action": "HOLD",
+    "price": 100.45,
+    "rsi": 26.12,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "MLCF",
+    "action": "HOLD",
+    "price": 127.58,
+    "rsi": 36.72,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CHCC",
+    "action": "HOLD",
+    "price": 174.04,
+    "rsi": 36.66,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "ATRL",
+    "action": "HOLD",
+    "price": 425.3,
+    "rsi": 15.65,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "CNERGY",
+    "action": "HOLD",
+    "price": 23.2,
+    "rsi": 33.53,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "FFC",
+    "action": "HOLD",
+    "price": 104.37,
+    "rsi": 23.61,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "HASCOL",
+    "action": "HOLD",
+    "price": 337.52,
+    "rsi": 40.84,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "NML",
+    "action": "HOLD",
+    "price": 152.27,
+    "rsi": 39.76,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PAEL",
+    "action": "HOLD",
+    "price": 71.28,
+    "rsi": 20.08,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "POL",
+    "action": "HOLD",
+    "price": 534.62,
+    "rsi": 58.19,
+    "checks": {
+      "RSI oversold": false,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": true,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "Price above/reclaiming EMA20; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "PTC",
+    "action": "HOLD",
+    "price": 17.18,
+    "rsi": 25.8,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SNGP",
+    "action": "HOLD",
+    "price": 81.57,
+    "rsi": 12.33,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
+  },
+  {
+    "symbol": "SSGC",
+    "action": "HOLD",
+    "price": 36.35,
+    "rsi": 20.13,
+    "checks": {
+      "RSI oversold": true,
+      "MACD bullish crossover": false,
+      "Price above/reclaiming EMA20": false,
+      "Volume spike": false,
+      "KSE trend not bearish": true,
+      "Macro acceptable": true
+    },
+    "reason": "RSI oversold; KSE trend not bearish; Macro acceptable",
+    "time": "2026-12-30T22:54:20.995853+05:00",
+    "market_trend": "Neutral",
+    "kse100": 0.0,
+    "macro": {
+      "score": 0.604,
+      "headlines": [
+        "Pakistan Economy Grows Faster Than Expected as Recovery Builds - Bloomberg.com",
+        "Pakistan Economy - Pakistan GDP Grew 3.8% in 1QFY27; Agriculture Posted 9-Quarter High Growth of 5.07% - Smartkarma",
+        "Pakistan-GCC Free Trade Agreement: Benefits and Economic Opportunities - Howl.Link",
+        "Can a New Trade Route to Russia Transform Pakistan\u2019s Economic and Strategic Future? - The Media Line",
+        "Recapping India-Pakistan Bilateral Ties in 2026 - The Diplomat \u2013 Asia-Pacific Current Affairs Magazine",
+        "Pakistan set to climb to 20th-largest economy by 2050 - The Express Tribune",
+        "Gulf Countries, Pakistan Eye New Phase of Economic Partnership - ASHARQ AL-AWSAT English",
+        "Iran war adds $3.8 billion to Pakistan\u2019s economic burden in 2026 \u2014 official figures - Arab News PK"
+      ],
+      "reasons": [
+        "Oil surge hurts Pakistan import bill / \u062a\u06cc\u0644 \u0627\u0636\u0627\u0641\u06c1 \u062f\u0631\u0622\u0645\u062f\u06cc \u0628\u0644 \u0628\u0691\u06be\u0627\u062a\u0627 \u06c1\u06d2",
+        "IMF tranche approval bullish / IMF \u0642\u0633\u0637 \u0645\u0646\u0638\u0648\u0631\u06cc bullish",
+        "SBP cut helps leveraged sectors / SBP cut leveraged sectors \u06a9\u06d2 \u0644\u06cc\u06d2 \u0645\u062b\u0628\u062a"
+      ]
+    }
   }
 ]
